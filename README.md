@@ -74,6 +74,10 @@ The merging algorithm:
 - Document scans
 - Any tall/scrolling capture
 
+## Support
+
+Ask questions or share feedback in the [Long Image OCR Skill Discord community](https://discord.gg/SXyrqfmhk2).
+
 ## License
 
 MIT
