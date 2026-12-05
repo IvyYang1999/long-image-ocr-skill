@@ -76,7 +76,7 @@ The merging algorithm:
 
 ## Support
 
-Ask questions or share feedback in the [Long Image OCR Skill Discord community](https://discord.gg/SXyrqfmhk2).
+Ask questions or share feedback in the [Long Image OCR Skill Discord community](https://discord.gg/SXyrqfmhk2) or [Telegram group](https://t.me/+J-qiI6VUb1I3ZDU1).
 
 ## License
 
